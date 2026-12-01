@@ -1,0 +1,23 @@
+# 运行产物与临时文件（不需要进仓库）
+output/
+raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Excel / Office 临时锁文件
+~$*
+*.tmp
+
+# 日志
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
